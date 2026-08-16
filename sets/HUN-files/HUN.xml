@@ -5,14 +5,14 @@
 			<name>HUN</name>
 			<longname>Monster Hunter</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-07-05</releasedate>
+			<releasedate>2026-08-16</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
 			<name>CU03 — Great Girros</name>
 			<text>Exhaust — {2}{U}: Put a +1/+1 counter on this creature. Tap up to one target creature and put a stun counter on it.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/0.png" num="153">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/0.png" num="155">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -33,7 +33,7 @@ Whenever this creature deals combat damage to a player, tap target creature they
 Salvage {1}{W}{U} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
 ---
 (Back): Snowfletcher</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/1_front.png" num="164a">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/1_front.png" num="166a">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -56,7 +56,7 @@ Whenever equipped creature attacks, tap target creature defending player control
 Equip {2}
 ---
 (Front): Legiana</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/1_back.png" num="164b">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/1_back.png" num="166b">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -73,8 +73,8 @@ Equip {2}
 		<card>
 			<name>Swiftstrike Hunter</name>
 			<text>Trample, haste
-Whenever you attack, choose target attacking creature. Attach up to one target Equipment you control to it, then it gets +X/+0 until end of turn, where X is the number of equipped creatures you control.</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/2.png" num="120">HUN</set>
+Whenever you attack, choose target attacking creature. Attach up to one target Equipment you control to it, then it gets +1/+0 until end of turn for each equipped creature you control.</text>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/2.png" num="121">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -91,7 +91,7 @@ Whenever you attack, choose target attacking creature. Attach up to one target E
 		<card>
 			<name>Resourceful Hunter</name>
 			<text>Whenever a creature an opponent controls dies, if a source you controlled dealt damage to it this turn, create a Component token. This ability triggers only once each turn. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/3.png" num="117">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/3.png" num="118">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -124,8 +124,8 @@ You gain 3 life.</text>
 		</card>
 		<card>
 			<name>The Meowscular Chef</name>
-			<text>Whenever The Meowscular Chef enters or attacks, you may exile target creature card from a graveyard. If you do, create a Food token.
-Whenever you sacrifice an artifact, put a +1/+1 counter on target Ranger you control. This ability triggers only once each turn.</text>
+			<text>Whenever The Meowscular Chef attacks, you may exile target creature card from a graveyard. If you do, create a Food token.
+Whenever you sacrifice a token, put a +1/+1 counter on target Ranger you control. This ability triggers only once each turn.</text>
 			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/5.png" num="95">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -186,7 +186,7 @@ Create a Food token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this 
 			<name>Third Fleet Master</name>
 			<text>Modified creatures you control get +1/+1 and have ward {X}, where X is the number of modifications they have. (Equipment, Auras you control, and counters are modifications.)
 Noncreature, non-Equipment artifacts you control are Equipment in addition to their other types and have equip {1}.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/8.png" num="169">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/8.png" num="171">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -220,8 +220,8 @@ Whenever this creature attacks, it deals 1 damage to target creature defending p
 		</card>
 		<card>
 			<name>Elder Fugen of Kamura</name>
-			<text>Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)
-Whenever a creature you control attacks alone, it gains first strike until end of turn. Whenever that creature deals combat damage to a player this turn, put a +1/+1 counter on it and draw a card.</text>
+			<text>Creatures you control that are attacking alone have first strike and trample.
+Whenever one or more creatures you control deal combat damage to a player, draw a card.</text>
 			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/10.png" num="103">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -239,7 +239,7 @@ Whenever a creature you control attacks alone, it gains first strike until end o
 		<card>
 			<name>Hunter&apos;s Companions</name>
 			<text>Create a 1/1 white Cat Ranger creature token, and a 2/2 green Dog Ranger creature token. Put an exalted counter on each of them. (Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among your permanents.)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/11.png" num="163">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/11.png" num="165">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -259,7 +259,7 @@ Whenever a creature you control attacks alone, it gains first strike until end o
 Salvage {1}{W}{B} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
 ---
 (Back): Seltas Cannon</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/12_front.png" num="119a">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/12_front.png" num="120a">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -277,12 +277,11 @@ Salvage {1}{W}{B} (You may cast this card from your graveyard transformed for it
 		<card>
 			<name>Seltas Cannon</name>
 			<text>Salvaged (When this enters, attach it to target creature you control. If it would be put into a graveyard from anywhere, exile it instead.)
-Equipped creature gets +2/+0.
-{1}, Sacrifice a token: Equipped creature gains indestructible until end of turn. Tap it.
+Equipped creature gets +2/+0 and has &quot;{1}, Sacrifice a token: This creature gains indestructible until end of turn. Tap it.&quot;
 Equip {2}
 ---
 (Front): Seltas Queen</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/12_back.png" num="119b">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/12_back.png" num="120b">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -320,7 +319,7 @@ Equip {2}
 			<name>CG01 — Helpful Grimalkyne</name>
 			<text>Whenever a creature you control attacks alone, it gets +1/+1 until end of turn.
 When this creature dies, create a 1/1 white Cat Ranger creature token.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/14.png" num="125">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/14.png" num="127">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -338,7 +337,7 @@ When this creature dies, create a 1/1 white Cat Ranger creature token.</text>
 		<card>
 			<name>Part Break</name>
 			<text>Enchant creature
-When this Aura enters, remove all counters from enchanted creature and create a tapped Component token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)
+When this Aura enters, create a tapped Component token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)
 Enchanted creature gets -2/-2.</text>
 			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/15.png" num="53">HUN</set>
 			<prop>
@@ -346,8 +345,8 @@ Enchanted creature gets -2/-2.</text>
 				<side>front</side>
 				<type>Enchantment — Aura</type>
 				<maintype>Enchantment</maintype>
-				<manacost>2B</manacost>
-				<cmc>3</cmc>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 			</prop>
@@ -357,7 +356,7 @@ Enchanted creature gets -2/-2.</text>
 		<card>
 			<name>CG13 — Vigorwasp Spray</name>
 			<text>Put a +1/+1 counter on target creature. Prevent all combat damage that would be dealt to it this turn.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/16.png" num="161">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/16.png" num="163">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -411,7 +410,7 @@ Whenever you invade, this creature deals 1 damage to each opponent. (You invade 
 			<text>Enchant creature
 Enchanted creature gets +4/+2 and has &quot;Whenever this creature deals combat damage to a player, remove all -1/-1 counters from it.&quot;
 At the beginning of your upkeep, put a -1/-1 counter on enchanted creature.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/19.png" num="160">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/19.png" num="162">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -429,7 +428,7 @@ At the beginning of your upkeep, put a -1/-1 counter on enchanted creature.</tex
 			<text>Vigilance
 Blights you control have indestructible.
 Whenever this creature deals combat damage to a player,</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/20.png" num="165">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/20.png" num="167">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -446,7 +445,7 @@ Whenever this creature deals combat damage to a player,</text>
 		<card>
 			<name>Malfestio</name>
 			<text>Flying
-Whenever this creature attacks, you may capitalize {3}. If you do, you gain 3 life and draw a card. (For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)</text>
+Whenever this creature attacks, you may capitalize {2}. When you do, tap target creature defending player controls and put a stun counter on it. (For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)</text>
 			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/21.png" num="112">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -483,7 +482,7 @@ Each creature card in your graveyard has scavenge. The scavenge cost is equal to
 			<text>Flash
 When this artifact is put into a graveyard from the battlefield, draw a card.
 {3}, {T}, Sacrifice this artifact: Tap target creature. If it&apos;s attacking, remove it from combat. Put a stun counter on it.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/23.png" num="135">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/23.png" num="137">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -498,7 +497,7 @@ When this artifact is put into a graveyard from the battlefield, draw a card.
 			<name>CU04 — Gypceros</name>
 			<text>Flying
 Whenever this creature attacks, tap target creature defending player controls.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/24.png" num="154">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/24.png" num="156">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -516,7 +515,7 @@ Whenever this creature attacks, tap target creature defending player controls.</
 			<name>CA06 — Bubble Fox Soap</name>
 			<text>When this artifact enters, you may draw a card. If you do, discard a card.
 {3}, {T}, Sacrifice this artifact: Remove all counters from target creature. Unattach all Equipment from it. Activate only as a sorcery.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/25.png" num="172">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/25.png" num="174">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -531,7 +530,7 @@ Whenever this creature attacks, tap target creature defending player controls.</
 			<name>CR04 — Aknosom</name>
 			<text>During your turn, this creature has flying.
 When this creature enters, create a Blast Blight token attached to up to one target creature. (If enchanted creature would be dealt damage, it&apos;s dealt twice that much damage instead. Then, destroy this Blight.)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/26.png" num="158">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/26.png" num="160">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -629,7 +628,7 @@ Equip {3}
 			<text>Trample, lifelink
 Whenever Zoh Shia deals combat damage to a player, put that many cocoon counters on it.
 {W}{B}, Pay X life, Remove X cocoon counters from Zoh Shia: Return target creature card with mana value X from your graveyard to the battlefield tapped with a finality counter on it. It&apos;s an artifact in addition to its other types.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/30.png" num="170">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/30.png" num="172">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -648,7 +647,7 @@ Whenever Zoh Shia deals combat damage to a player, put that many cocoon counters
 			<text>Vigilance
 This creature enters with a number of +1/+1 counters on it equal to the amount of mana spent to cast it.
 Whenever this creature attacks, you may remove a counter from it. If you do, it can&apos;t be blocked this turn.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/31.png" num="166">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/31.png" num="168">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -665,7 +664,7 @@ Whenever this creature attacks, you may remove a counter from it. If you do, it 
 		<card>
 			<name>Breakneck Escape</name>
 			<text>Return target permanent you own and all Auras you own attached to it to your hand. If it was a modified creature, draw a card. (Equipment, Auras you control, and counters are modifications.)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/32.png" num="152">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/32.png" num="154">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -756,7 +755,7 @@ When Nargacuga enters, until your next turn, spells you cast from your graveyard
 			<text>Choose one —
 • Target creature you control deals damage equal to its power to target creature you don&apos;t control.
 • Destroy target artifact.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/37.png" num="126">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/37.png" num="128">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -932,7 +931,7 @@ Lightning Javelin deals 3 damage to any target. Scry 1.</text>
 			<name>CW15 — Demon Mode</name>
 			<text>Enchant creature
 Whenever enchanted creature attacks, it gets +1/+0 and gains first strike until end of turn. If it&apos;s equipped, it also gains double strike until end of turn.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/46.png" num="132">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/46.png" num="134">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -947,7 +946,7 @@ Whenever enchanted creature attacks, it gets +1/+0 and gains first strike until 
 		</card>
 		<card>
 			<name>CR02 — Scrappy Felyne</name>
-			<text>Whenever a creature you control attacks alone, attach up to one target Equipment you control to it.</text>
+			<text>Whenever a creature you control attacks alone, it gets +1/+0 until end of turn. ttach up to one target Equipment you control to it.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/47.png" num="60">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1039,7 +1038,7 @@ At the beginning of your end step, if you sacrificed a permanent this turn, put 
 		</card>
 		<card>
 			<name>Provisions Manager</name>
-			<text>Whenever this creature or another Human or Ranger you control enters, create a Weapon token. When you do, attach it to target creature you control. This ability triggers only once each turn. (It&apos;s an Equipment artifact with &quot;Equipped creature gets +1/+1&quot; and equip {2}.)</text>
+			<text>Whenever another Human or Ranger you control enters, create a Weapon token. Attach it to that creature. This ability triggers only once each turn. (It&apos;s an Equipment artifact with &quot;Equipped creature gets +1/+1&quot; and equip {2}.)</text>
 			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/52.png" num="20">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1050,7 +1049,7 @@ At the beginning of your end step, if you sacrificed a permanent this turn, put 
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/2</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Weapon</related>
@@ -1062,7 +1061,7 @@ Whenever you cast a prepare spell, you may pay {2}. If you do, copy it. You may 
 Salvage {U}{R} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
 ---
 (Back): Finblade Greatsword</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/53_front.png" num="116a">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/53_front.png" num="117a">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1085,7 +1084,7 @@ Whenever equipped creature attacks, you may pay {2}. If you do, it becomes prepa
 Equip {2}
 ---
 (Front): Plesioth</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/53_back.png" num="116b">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/53_back.png" num="117b">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1247,7 +1246,7 @@ At the beginning of combat on your turn, put a number of +1/+1 counters equal to
 			<name>CU09 — Deafening Roar</name>
 			<text>Counter target spell that targets you or a permanent you control.
 Draw a card.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/62.png" num="171">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/62.png" num="173">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1337,7 +1336,7 @@ Islandcycling {2} ({2}, Discard this card: Search your library for an Island car
 		<card>
 			<name>The Seeker, of the First Fleet</name>
 			<text>The Seeker can&apos;t be blocked by creatures with greater power.
-Whenever The Seeker deals combat damage to a player, draw a card for each other attacking modified attacking creature you control. (Equipment, Auras you control, and counters are modifications.)</text>
+Whenever The Seeker deals combat damage to a player, draw a card for each other modified attacking creature you control. (Equipment, Auras you control, and counters are modifications.)</text>
 			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/67.png" num="36">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1443,7 +1442,7 @@ Destroy target creature. Its controller loses 2 life.</text>
 			<text>Enchant creature
 Enchanted creature can&apos;t attack or block.
 {3}{W}, Sacrifice this Aura: Exile enchanted creature. Create a 1/1 white Cat Ranger creature token. Activate only as a sorcery.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/73.png" num="150">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/73.png" num="152">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1458,8 +1457,8 @@ Enchanted creature can&apos;t attack or block.
 		</card>
 		<card>
 			<name>CW05 — Gajalaka Scout</name>
-			<text>When this creature enters or dies, create a 1/1 white Cat Ranger creature token.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/74.png" num="131">HUN</set>
+			<text>When this creature enters, if it was cast, and when it dies, create a 1/1 white Cat Ranger creature token.</text>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/74.png" num="133">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1494,15 +1493,15 @@ Enchanted creature can&apos;t attack or block.
 		<card>
 			<name>Wirebug Ride</name>
 			<text>This spell costs {2} less to cast if it targets a creature with power less than the greatest power among creatures you control.
-Gain control of target creature until end of turn. Untap it. It gains haste until end of turn and must be blocked this turn if able.</text>
+Gain control of target creature until end of turn. Untap it. Until end of turn, it gains haste and must be blocked if able.</text>
 			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/76.png" num="79">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>2RR</manacost>
-				<cmc>4</cmc>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
@@ -1531,7 +1530,7 @@ At the beginning of each end step, put two +1/+1 counters on each creature you c
 			<text>As an additional cost to cast this spell, capitalize {8}. (Each counter you remove from your creatures pays for {1}, and each token you sacrifice pays for {2}.)
 Flying, haste
 Whenever Shagaru Magala attacks, until your next turn, each of up to X target creatures attack each combat if able and gain &quot;Whenever this creature deals combat damage, you lose that much life,&quot; where X is the number of permanents you&apos;ve sacrificed this turn.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/78.png" num="167">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/78.png" num="169">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1549,7 +1548,7 @@ Whenever Shagaru Magala attacks, until your next turn, each of up to X target cr
 			<name>CB12 — Ominous Portent</name>
 			<text>As an additional cost to cast this spell, capitalize {2}. (For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)
 Surveil 2, then draw two cards.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/79.png" num="124">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/79.png" num="126">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1570,7 +1569,7 @@ This creature enters prepared. (While it&apos;s prepared, you may cast a copy of
 ---
 
 You may discard a card. If you do, draw two cards.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/80.png" num="128">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/80.png" num="130">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -1587,7 +1586,7 @@ You may discard a card. If you do, draw two cards.</text>
 		<card>
 			<name>CU05 — Felyne Treasure Hunter</name>
 			<text>Whenever this creature deals combat damage to a player, draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/81.png" num="129">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/81.png" num="131">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1604,7 +1603,7 @@ You may discard a card. If you do, draw two cards.</text>
 		<card>
 			<name>CR04 — Purrloining Pirate</name>
 			<text>Whenever this creature attacks, you may sacrifice an artifact or creature. If you do, create a Component token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/82.png" num="127">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/82.png" num="129">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1621,8 +1620,8 @@ You may discard a card. If you do, draw two cards.</text>
 		</card>
 		<card>
 			<name>CB11 — Vicious Rebirth</name>
-			<text>Target creature gains deathtouch until end of turn. When it dies this turn, return it to the battlefield tapped under its owner&apos;s control.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/83.png" num="123">HUN</set>
+			<text>Until end of turn, target creature gets +1/+1 and gains &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control.&quot;</text>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/83.png" num="125">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1638,7 +1637,7 @@ You may discard a card. If you do, draw two cards.</text>
 		<card>
 			<name>CW04 — Kecha Wacha</name>
 			<text>When this creature enters, create a Water Blight token attached to up to one target creature. (Enchanted creature can&apos;t attack, loses all abilities, and has &quot;{3}, {T}: Destroy Water Blight. Activate only as a sorcery.&quot;)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/84.png" num="148">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/84.png" num="150">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1712,7 +1711,7 @@ You may discard a card. If you do, draw two cards.</text>
 		</card>
 		<card>
 			<name>CU14 — Muck-Lurker Jyuratodus</name>
-			<text>Quarry {3}{U} — 6/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
+			<text>Quarry {3}{U} — 7/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
 When this permanent enters, up to one target creature&apos;s owner puts it on their choice of the top or bottom of their library.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/88.png" num="34">HUN</set>
 			<prop>
@@ -1747,7 +1746,7 @@ When this permanent enters, up to one target creature&apos;s owner puts it on th
 		</card>
 		<card>
 			<name>CW13 — Nerscylla</name>
-			<text>[b]Quarry[/b] {2}{W} — 5/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
+			<text>Quarry {2}{W} — 5/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
 Reach
 When this permanent enters, exile up to one target nonland permanent you don&apos;t control until this permanent leaves the battlefield.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/90.png" num="15">HUN</set>
@@ -1768,7 +1767,7 @@ When this permanent enters, exile up to one target nonland permanent you don&apo
 			<name>CR03 — Pyrantula</name>
 			<text>Reach
 Exhaust — {1}{R}, {T}: Create a Blast Blight token attached to target creature. Put a +1/+1 counter on this creature. Activate only as a sorcery. (If enchanted creature would be dealt damage, it&apos;s dealt twice that much damage instead. Then, destroy this Blight. Activate only once.) (Activate each exhaust ability only once.)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/91.png" num="157">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/91.png" num="159">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1841,7 +1840,7 @@ Whenever you invade, this creature gets +1/+0 and gains menace until end of turn
 		<card>
 			<name>CW05 — Placid Arzuros</name>
 			<text>Whenever a creature you control attacks alone, you gain 2 life.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/95.png" num="149">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/95.png" num="151">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1858,8 +1857,8 @@ Whenever you invade, this creature gets +1/+0 and gains menace until end of turn
 		<card>
 			<name>CW12 — Avalanche Tackle</name>
 			<text>Choose one —
-• This spell deals 5 damage to target tapped creature.
-• Destroy target enchantment.</text>
+• This spell deals 4 damage to target tapped creature.
+• Destroy target artifact or enchantment.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/96.png" num="14">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1919,7 +1918,7 @@ Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)
 			<name>CR07 — Great Wroggi</name>
 			<text>Haste
 When this creature enters, create a Wounding Blight token attached to target opponent. (At the beginning of enchanted player&apos;s first main phase, this Blight deals 1 damage to them. Then, they may pay {2}. If they do, destroy this blight.)</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/98.png" num="159">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/98.png" num="161">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2002,7 +2001,7 @@ When this creature enters, choose one—
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/102.png" num="140">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/102.png" num="142">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2022,7 +2021,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/103.png" num="147">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/103.png" num="149">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2042,7 +2041,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/104.png" num="142">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/104.png" num="144">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2062,7 +2061,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/105.png" num="143">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/105.png" num="145">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2082,7 +2081,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/106.png" num="145">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/106.png" num="147">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2102,7 +2101,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/107.png" num="139">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/107.png" num="141">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2117,12 +2116,12 @@ Draw a card.</text>
 		<card>
 			<name>Seliana // Fuel the Smelter</name>
 			<text>This land enters tapped and prepared. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
-{T}: Add {R} or {U}.
+{T}: Add {U} or {R}.
 
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/108.png" num="144">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/108.png" num="146">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2142,7 +2141,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/109.png" num="141">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/109.png" num="143">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2162,7 +2161,7 @@ Draw a card.</text>
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/110.png" num="146">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/110.png" num="148">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2179,7 +2178,7 @@ Draw a card.</text>
 			<text>Flying, lifelink
 This creature enters with a +1/+1 counter on it.
 When this creature dies, each player loses 2 life.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/111.png" num="156">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/111.png" num="158">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2252,7 +2251,7 @@ Capitalize {4}{B}: Each opponent loses 2 life. (For capitalize costs, removing c
 		<card>
 			<name>Vaal Hazak, The Corpse-Coated</name>
 			<text>As an additional cost to cast this spell, capitalize {6}. (For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)
-Flying
+Flying, lifelink
 At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn.</text>
 			<set rarity="masterpiece" picurl="https://mocandragon.github.io/sets/HUN-files/img/115.png" num="4">HUN</set>
 			<prop>
@@ -2339,7 +2338,7 @@ Islandcycling {2} ({2}, Discard this card: Search your library for an Island car
 		</card>
 		<card>
 			<name>CB13 — Lurking Khezu</name>
-			<text>Quarry {2}{B} — 5/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
+			<text>Quarry {2}{B} — 6/ (You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)
 Flying
 When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/120.png" num="49">HUN</set>
@@ -2378,7 +2377,7 @@ When this permanent enters, target opponent reveals their hand. You choose a non
 Shah Dalamadur enters tapped with a +1/+1 counter on it.
 If Shah Dalamadur would untap, if its power is less than 30, it doesn&apos;t untap.
 Whenever a source you control deals damage, put that many +1/+1 counters on Shah Dalamadur.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/122.png" num="168">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/122.png" num="170">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2415,7 +2414,7 @@ Whenever one or more counters are removed from a creature you control, draw a ca
 			<name>Wyverian Scout</name>
 			<text>Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)
 Whenever another creature you control attacks alone, put a +1/+1 counter on this creature.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/124.png" num="162">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/124.png" num="164">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2451,7 +2450,7 @@ Whenever another creature you control attacks alone, mill a card. If that card i
 			<name>Bunny Dango</name>
 			<text>When you cast this spell, copy it. (The copy becomes a token.)
 {2}, {T}, Sacrifice this artifact: Target player gains 3 life. Put a +1/+1 counter on up to one target creature. Activate only as a sorcery.</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/126.png" num="133">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/126.png" num="135">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2592,7 +2591,7 @@ Destructive Emergence deals 6 damage to target creature or battle.</text>
 			<name>Wyverian Chief</name>
 			<text>When this creature enters, create a Food token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this token: You gain 3 life.&quot;)
 Tokens you control have exalted. (Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among your permanents.)</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/134.png" num="122">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/134.png" num="124">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2704,7 +2703,7 @@ Whenever this creature attacks, you may put a stun counter on it. If you do, dou
 		<card>
 			<name>CB03 — Beetleclad Bruiser</name>
 			<text>{1}, Sacrifice a token: Put a +1/+1 counter on this creature. Activate only once each turn.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/139.png" num="155">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/139.png" num="157">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2778,8 +2777,8 @@ Whenever equipped creature deals combat damage to a creature, tap that creature 
 		</card>
 		<card>
 			<name>CU08 — Gobul</name>
-			<text>Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
-{2}{U}: This creature can&apos;t be blocked this turn.</text>
+			<text>Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
+{3}{U}: This creature can&apos;t be blocked this turn.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/143.png" num="29">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -2796,7 +2795,7 @@ Whenever equipped creature deals combat damage to a creature, tap that creature 
 		</card>
 		<card>
 			<name>CA01 — Guardian Seikret</name>
-			<text>When this creature enters, search your library for a basic land card, reveal it, then shuffle and put that card on top.
+			<text>When this creature enters, you may search your library for a basic land card, reveal it, then shuffle and put that card on top.
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/144.png" num="1">HUN</set>
 			<prop>
@@ -2812,7 +2811,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 		</card>
 		<card>
 			<name>CU04 — Great Jagras</name>
-			<text>[b]Vigilance[/b]
+			<text>Vigilance
 This creature enters with a shield counter on it. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/145.png" num="26">HUN</set>
 			<prop>
@@ -2852,7 +2851,7 @@ Whenever Frederica attacks, create a tapped and attacking token that&apos;s a co
 Enchant creature
 When this Aura enters, put a shield counter on enchanted creature. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
 Enchanted creature gets +1/+1.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/147.png" num="130">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/147.png" num="132">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2868,8 +2867,8 @@ Enchanted creature gets +1/+1.</text>
 		<card>
 			<name>Weapon Maintenance</name>
 			<text>When this enchantment enters, choose target equipment card or card with salvage in your graveyard. Return it to the battlefield. If it has salvage, it enters transformed.
-{1}{R}{W}: Put a hone counter on target Equipment you control without one on it. It gains &quot;Equipped creature gets +1/+1.&quot; Attach it to target creature you control.</text>
-			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/148.png" num="121">HUN</set>
+{2}{R}{W}: Put a hone counter on target Equipment you control. Attach it to target creature you control. Activate only during your turn. (Each hone counter on an Equipment grants +1/+0 to equipped creature.)</text>
+			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/148.png" num="123">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3077,7 +3076,7 @@ Flashback {1}{G}. Flashback only as a sorcery. (You may cast this card from your
 		<card>
 			<name>CW15 — Power Chord</name>
 			<text>Target creature you control gets +2/+2 until end of turn. If a permanent left the battlefield under your control this turn, put two +1/+1 counters on that creature instead.</text>
-			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/158.png" num="151">HUN</set>
+			<set rarity="special" picurl="https://mocandragon.github.io/sets/HUN-files/img/158.png" num="153">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3130,7 +3129,7 @@ Whenever this creature deals damage to a creature an opponent controls, if that 
 			<name>Blazing Nu Udra</name>
 			<text>This creature enters with eight oil counters on it.
 This creature gets +1/+1 for each counter on it.
-If this creature would be dealt damage while it has an oil counter on it, instead prevent that damage and remove one from it. If the source of that damage was a creature, this creature deals that much damage to that creature. Otherwise, it deals that damage to that source&apos;s controller.</text>
+If this creature would be dealt damage by a source an opponent controls while it has an oil counter on it, instead prevent that damage and remove one from it. This creature deals damage equal to the damage prevented this way to that source&apos;s controller.</text>
 			<set rarity="rare" picurl="https://mocandragon.github.io/sets/HUN-files/img/161.png" num="58">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -3254,7 +3253,7 @@ Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card
 ---
 
 Draw a card.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/167.png" num="138">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/167.png" num="140">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -3285,9 +3284,8 @@ Target creature you control fights target creature you don&apos;t control.</text
 		</card>
 		<card>
 			<name>CG14 — Pop-Up Camp</name>
-			<text>When this artifact enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
-When this artifact is sacrificed, draw a card. Then you may put a land card from your hand onto the battlefield.
-{2}{G}: Sacrifice this artifact.</text>
+			<text>When this artifact enters or leaves the battlefield, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+{2}{G}, Sacrifice this artifact: You may put a land card from your hand onto the battlefield. (Do this after you resolve its leaves ability.)</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/169.png" num="92">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -3374,7 +3372,7 @@ When this Aura is put into a graveyard from the battlefield, create a tapped Com
 		<card>
 			<name>CB15 — Harvest the Fallen</name>
 			<text>As an additional cost to cast this spell, sacrifice an artifact or creature.
-You draw a card and create a Component token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)
+Draw a card. Create a Component token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.&quot;)
 Flashback {3}{B}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/174.png" num="51">HUN</set>
 			<prop>
@@ -3416,7 +3414,7 @@ Each opponent discards a card and loses 2 life.</text>
 			<name>CA05 — Hunting Trophy</name>
 			<text>When this artifact enters, put a +1/+1 counter on up to one target creature.
 {T}: Add one mana of any color.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/176.png" num="136">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/176.png" num="138">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3449,7 +3447,7 @@ When this creature enters, tap up to one target creature.</text>
 			<text>When this Equipment enters, attach it to target Ranger you control.
 Equipped creature gets +2/+1.
 Equip {2}</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/178.png" num="137">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/178.png" num="139">HUN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3469,7 +3467,7 @@ Crew 3
 ---
 
 Draw two cards, then discard two cards.</text>
-			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/179.png" num="134">HUN</set>
+			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/179.png" num="136">HUN</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -3519,7 +3517,7 @@ Draw two cards, then discard two cards.</text>
 		</card>
 		<card>
 			<name>Component HUN</name>
-			<text>{1}, {T}: Exile the top card of your library. Until the end of your next turn, you may play that card.</text>
+			<text>{1}, {T}, Sacrifice this artifact: Exile the top card of your library. Until the end of your next turn, you may play that card.</text>
 			<set rarity="common" picurl="https://mocandragon.github.io/sets/HUN-files/img/182.png" num="6">HUN</set>
 			<prop>
 				<layout>normal</layout>
@@ -3584,11 +3582,11 @@ Equip {2}</text>
 		<card>
 			<name>Ruthless Yian-Garuga</name>
 			<text>Flying
-Whenever you sacrifice one or more permanents, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+Whenever you sacrifice one or more permanents, you may put that many +1/+1 counters on this creature. Do this only once each turn.
 Salvage {U}{B} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
 ---
 (Back): Scarred Wolf-Bird&apos;s Regalia</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/186_front.png" num="118a">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/186_front.png" num="119a">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -3606,11 +3604,11 @@ Salvage {U}{B} (You may cast this card from your graveyard transformed for its S
 		<card>
 			<name>Scarred Wolf-Bird&apos;s Regalia</name>
 			<text>Salvaged (When this enters, attach it to target creature you control. If it would be put into a graveyard from anywhere, exile it instead.)
-Whenever you sacrifice one or more permanents, put a +1/+1 counter on equipped creature. It gains[b] [/b]flying[b] [/b]until end of turn. This ability triggers only once each turn.
+Equipped creature has &quot;Whenever you sacrifice a permanent, put a +1/+1 counter on this creature. It gains[b] [/b]flying[b] [/b]until end of turn. This ability triggers only once each turn.&quot;
 Equip {2}
 ---
 (Front): Ruthless Yian-Garuga</text>
-			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/186_back.png" num="118b">HUN</set>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/186_back.png" num="119b">HUN</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -3623,6 +3621,92 @@ Equip {2}
 			</prop>
 			<tablerow>1</tablerow>
 			<related attach="transform">Ruthless Yian-Garuga</related>
+		</card>
+		<card>
+			<name>Opportunist Legiana</name>
+			<text>Flying, ward {2}
+Whenever this creature attacks, if you removed a counter from a creature this turn, put a +1/+1 counter on this creature, then scry 1.
+Salvage {W}{U} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
+---
+(Back): Snowfletcher</text>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/187_front.png" num="116a">HUN</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Drake</type>
+				<maintype>Creature</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Snowfletcher</related>
+		</card>
+		<card>
+			<name>Snowfletcher</name>
+			<text>Salvaged (When this enters, attach it to target creature you control. If it would be put into a graveyard from anywhere, exile it instead.)
+Equipped creature has ward {2} and &quot;Whenever this creature attacks, if you removed a counter from a creature this turn, put a +1/+1 counter on this creature.&quot;
+Equip {2}
+---
+(Front): Opportunist Legiana</text>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/187_back.png" num="116b">HUN</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Opportunist Legiana</related>
+		</card>
+		<card>
+			<name>Territorial Anjanath</name>
+			<text>Haste
+Enrage — Whenever this creature is dealt damage, put two +1/+1 counters on it, then it deals 2 damage to each opponent. (It must survive the damage to get the counters.)
+Salvage {2}{R}{G} (You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)
+---
+(Back): Flammensucher</text>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/188_front.png" num="122a">HUN</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4RG</manacost>
+				<cmc>6</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Flammensucher</related>
+		</card>
+		<card>
+			<name>Flammensucher</name>
+			<text>Salvaged (When this enters, attach it to target creature you control. If it would be put into a graveyard from anywhere, exile it instead.)
+Equipped creature gets +2/+2 and has &quot;Whenever this creature is dealt damage, put two +1/+1 counters on it.&quot;
+Equip {4}
+---
+(Front): Territorial Anjanath</text>
+			<set rarity="uncommon" picurl="https://mocandragon.github.io/sets/HUN-files/img/188_back.png" num="122b">HUN</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Territorial Anjanath</related>
 		</card>
 	</cards>
 </cockatrice_carddatabase>

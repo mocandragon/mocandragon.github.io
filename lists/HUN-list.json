@@ -609,7 +609,7 @@
     },
     {
         "card_name": "Breakneck Escape",
-        "number": 152,
+        "number": 154,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -649,7 +649,7 @@
     },
     {
         "card_name": "CU03 \u2014 Great Girros",
-        "number": 153,
+        "number": 155,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -689,7 +689,7 @@
     },
     {
         "card_name": "CU04 \u2014 Gypceros",
-        "number": 154,
+        "number": 156,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -713,7 +713,7 @@
     },
     {
         "card_name": "CG13 \u2014 Vigorwasp Spray",
-        "number": 161,
+        "number": 163,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -721,7 +721,7 @@
     },
     {
         "card_name": "CW04 \u2014 Kecha Wacha",
-        "number": 148,
+        "number": 150,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -732,7 +732,7 @@
     },
     {
         "card_name": "CB03 \u2014 Beetleclad Bruiser",
-        "number": 155,
+        "number": 157,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -748,7 +748,7 @@
     },
     {
         "card_name": "Wyverian Scout",
-        "number": 162,
+        "number": 164,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -756,7 +756,7 @@
     },
     {
         "card_name": "CW05 \u2014 Placid Arzuros",
-        "number": 149,
+        "number": 151,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -767,7 +767,7 @@
     },
     {
         "card_name": "CB03 \u2014 Effluvium Raphinos",
-        "number": 156,
+        "number": 158,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -786,7 +786,7 @@
     },
     {
         "card_name": "CW13 \u2014 Ivy Trap Tactics",
-        "number": 150,
+        "number": 152,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -811,7 +811,7 @@
     },
     {
         "card_name": "CW15 \u2014 Power Chord",
-        "number": 151,
+        "number": 153,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -885,7 +885,7 @@
     },
     {
         "card_name": "CR03 \u2014 Pyrantula",
-        "number": 157,
+        "number": 159,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -905,7 +905,7 @@
     },
     {
         "card_name": "CR04 \u2014 Aknosom",
-        "number": 158,
+        "number": 160,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -925,7 +925,7 @@
     },
     {
         "card_name": "CR07 \u2014 Great Wroggi",
-        "number": 159,
+        "number": 161,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -945,7 +945,7 @@
     },
     {
         "card_name": "Frenzy Virus",
-        "number": 160,
+        "number": 162,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -977,7 +977,7 @@
     },
     {
         "card_name": "Ruthless Yian-Garuga",
-        "number": 118,
+        "number": 119,
         "shape": "transform double faced",
         "set": "HUN",
         "rotated": false,
@@ -1017,7 +1017,7 @@
     },
     {
         "card_name": "CB12 \u2014 Ominous Portent",
-        "number": 124,
+        "number": 126,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1060,31 +1060,66 @@
     },
     {
         "card_name": "Resourceful Hunter",
-        "number": 117,
+        "number": 118,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
         "position": "3"
     },
     {
-        "card_name": "CG12 \u2014 Crushing Impact",
-        "number": 126,
-        "shape": "normal",
+        "card_name": "Territorial Anjanath",
+        "number": 122,
+        "shape": "transform double faced",
         "set": "HUN",
         "rotated": false,
-        "position": "37"
+        "position": "188"
     },
     {
         "card_name": "Wyverian Chief",
-        "number": 122,
+        "number": 124,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
         "position": "134"
     },
     {
+        "card_name": "Opportunist Legiana",
+        "number": 116,
+        "shape": "transform double faced",
+        "set": "HUN",
+        "rotated": false,
+        "position": "187"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CR04 \u2014 Purrloining Pirate",
+        "number": 129,
+        "shape": "normal",
+        "set": "HUN",
+        "rotated": false,
+        "position": "82"
+    },
+    {
+        "card_name": "CG12 \u2014 Crushing Impact",
+        "number": 128,
+        "shape": "normal",
+        "set": "HUN",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "CG01 \u2014 Helpful Grimalkyne",
+        "number": 127,
+        "shape": "normal",
+        "set": "HUN",
+        "rotated": false,
+        "position": "14"
+    },
+    {
         "card_name": "CU09 \u2014 Iron Carapace",
-        "number": 130,
+        "number": 132,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1094,32 +1129,27 @@
         "card_name": "e"
     },
     {
-        "card_name": "CR04 \u2014 Purrloining Pirate",
-        "number": 127,
-        "shape": "normal",
-        "set": "HUN",
-        "rotated": false,
-        "position": "82"
+        "card_name": "e"
     },
     {
         "card_name": "Shah Dalamadur",
-        "number": 168,
+        "number": 170,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
         "position": "122"
     },
     {
-        "card_name": "CG01 \u2014 Helpful Grimalkyne",
-        "number": 125,
+        "card_name": "Hunter's Companions",
+        "number": 165,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
-        "position": "14"
+        "position": "11"
     },
     {
         "card_name": "Legiana",
-        "number": 164,
+        "number": 166,
         "shape": "transform double faced",
         "set": "HUN",
         "rotated": false,
@@ -1135,16 +1165,11 @@
         "card_name": "e"
     },
     {
-        "card_name": "Hunter's Companions",
-        "number": 163,
-        "shape": "normal",
-        "set": "HUN",
-        "rotated": false,
-        "position": "11"
+        "card_name": "e"
     },
     {
         "card_name": "Mizutsune",
-        "number": 165,
+        "number": 167,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1164,7 +1189,7 @@
     },
     {
         "card_name": "CU09 \u2014 Deafening Roar",
-        "number": 171,
+        "number": 173,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1199,7 +1224,7 @@
     },
     {
         "card_name": "Seltas Queen",
-        "number": 119,
+        "number": 120,
         "shape": "transform double faced",
         "set": "HUN",
         "rotated": false,
@@ -1231,7 +1256,7 @@
     },
     {
         "card_name": "CU05 \u2014 Felyne Treasure Hunter",
-        "number": 129,
+        "number": 131,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1239,7 +1264,7 @@
     },
     {
         "card_name": "CW05 \u2014 Gajalaka Scout",
-        "number": 131,
+        "number": 133,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1255,7 +1280,7 @@
     },
     {
         "card_name": "CB11 \u2014 Vicious Rebirth",
-        "number": 123,
+        "number": 125,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1271,7 +1296,7 @@
     },
     {
         "card_name": "Najarala",
-        "number": 166,
+        "number": 168,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1279,7 +1304,7 @@
     },
     {
         "card_name": "Zoh Shia, Ultimate Guardian",
-        "number": 170,
+        "number": 172,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1287,7 +1312,7 @@
     },
     {
         "card_name": "Plesioth",
-        "number": 116,
+        "number": 117,
         "shape": "transform double faced",
         "set": "HUN",
         "rotated": false,
@@ -1298,7 +1323,7 @@
     },
     {
         "card_name": "Weapon Maintenance",
-        "number": 121,
+        "number": 123,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1306,7 +1331,7 @@
     },
     {
         "card_name": "Third Fleet Master",
-        "number": 169,
+        "number": 171,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1317,7 +1342,7 @@
     },
     {
         "card_name": "CR07 \u2014 Pokaradon",
-        "number": 128,
+        "number": 130,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1328,7 +1353,7 @@
     },
     {
         "card_name": "Swiftstrike Hunter",
-        "number": 120,
+        "number": 121,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1348,7 +1373,7 @@
     },
     {
         "card_name": "CW15 \u2014 Demon Mode",
-        "number": 132,
+        "number": 134,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1390,7 +1415,7 @@
     },
     {
         "card_name": "Shagaru Magala, Heaven's Wheel",
-        "number": 167,
+        "number": 169,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1417,7 +1442,7 @@
     "a->colorless",
     {
         "card_name": "Bunny Dango",
-        "number": 133,
+        "number": 135,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1441,7 +1466,7 @@
     },
     {
         "card_name": "CA03 \u2014 Guild Airship",
-        "number": 134,
+        "number": 136,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1449,7 +1474,7 @@
     },
     {
         "card_name": "CA04 \u2014 Dung Bomb",
-        "number": 135,
+        "number": 137,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1457,7 +1482,7 @@
     },
     {
         "card_name": "CA05 \u2014 Hunting Trophy",
-        "number": 136,
+        "number": 138,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1465,7 +1490,7 @@
     },
     {
         "card_name": "CA06 \u2014 Diablos-Horn Spear",
-        "number": 137,
+        "number": 139,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1473,7 +1498,7 @@
     },
     {
         "card_name": "CA06 \u2014 Bubble Fox Soap",
-        "number": 172,
+        "number": 174,
         "shape": "normal",
         "set": "HUN",
         "rotated": false,
@@ -1502,7 +1527,7 @@
     },
     {
         "card_name": "Pokke Village",
-        "number": 143,
+        "number": 145,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1510,7 +1535,7 @@
     },
     {
         "card_name": "Third Fleet Research Base",
-        "number": 146,
+        "number": 148,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1518,7 +1543,7 @@
     },
     {
         "card_name": "Azuz, the Everforge",
-        "number": 138,
+        "number": 140,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1526,7 +1551,7 @@
     },
     {
         "card_name": "Kokoto Village",
-        "number": 141,
+        "number": 143,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1534,7 +1559,7 @@
     },
     {
         "card_name": "Kamura Village",
-        "number": 140,
+        "number": 142,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1557,7 +1582,7 @@
     },
     {
         "card_name": "Elgado Outpost",
-        "number": 139,
+        "number": 141,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1565,7 +1590,7 @@
     },
     {
         "card_name": "Seliana",
-        "number": 144,
+        "number": 146,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1573,7 +1598,7 @@
     },
     {
         "card_name": "Sild, the Keeper's Vigil",
-        "number": 145,
+        "number": 147,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1581,7 +1606,7 @@
     },
     {
         "card_name": "Val Habar",
-        "number": 147,
+        "number": 149,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,
@@ -1589,7 +1614,7 @@
     },
     {
         "card_name": "Moga Village",
-        "number": 142,
+        "number": 144,
         "shape": "adventure",
         "set": "HUN",
         "rotated": false,

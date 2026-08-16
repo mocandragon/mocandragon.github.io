@@ -1,4 +1,167 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Opportunist Legiana added.
+Territorial Anjanath added.
+
+
+Swiftstrike Hunter
+rules_text: Trample, haste
+Whenever you attack, choose target attacking creature. Attach up to one target Equipment you control to it, then it gets +X/+0 until end of turn, where X is the number of equipped creatures you control. => Trample, haste
+Whenever you attack, choose target attacking creature. Attach up to one target Equipment you control to it, then it gets +1/+0 until end of turn for each equipped creature you control.
+
+The Meowscular Chef
+rules_text: Whenever The Meowscular Chef enters or attacks, you may exile target creature card from a graveyard. If you do, create a Food token.
+Whenever you sacrifice an artifact, put a +1/+1 counter on target Ranger you control. This ability triggers only once each turn. => Whenever The Meowscular Chef attacks, you may exile target creature card from a graveyard. If you do, create a Food token.
+Whenever you sacrifice a token, put a +1/+1 counter on target Ranger you control. This ability triggers only once each turn.
+
+Elder Fugen of Kamura
+rules_text: Exalted [i](Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)[/i]
+Whenever a creature you control attacks alone, it gains first strike until end of turn. Whenever that creature deals combat damage to a player this turn, put a +1/+1 counter on it and draw a card. => Creatures you control that are attacking alone have first strike and trample.
+Whenever one or more creatures you control deal combat damage to a player, draw a card.
+
+Seltas Queen
+
+Part Break
+cost: {2}{B} => {1}{B}
+rules_text: Enchant creature
+When this Aura enters, remove all counters from enchanted creature and create a tapped Component token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+Enchanted creature gets -2/-2. => Enchant creature
+When this Aura enters, create a tapped Component token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+Enchanted creature gets -2/-2.
+
+Malfestio
+rules_text: Flying
+Whenever this creature attacks, you may capitalize {3}. If you do, you gain 3 life and draw a card. [i](For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)[/i] => Flying
+Whenever this creature attacks, you may capitalize {2}. When you do, tap target creature defending player controls and put a stun counter on it. [i](For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)[/i]
+
+CR02 — Scrappy Felyne
+rules_text: Whenever a creature you control attacks alone, attach up to one target Equipment you control to it. => Whenever a creature you control attacks alone, it gets +1/+0 until end of turn. ttach up to one target Equipment you control to it.
+
+Provisions Manager
+rules_text: Whenever this creature or another Human or Ranger you control enters, create a Weapon token. When you do, attach it to target creature you control. This ability triggers only once each turn. [i](It's an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i] => Whenever another Human or Ranger you control enters, create a Weapon token. Attach it to that creature. This ability triggers only once each turn. [i](It's an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i]
+pt: 2/2 => 2/3
+
+The Seeker, of the First Fleet
+rules_text: The Seeker can't be blocked by creatures with greater power.
+Whenever The Seeker deals combat damage to a player, draw a card for each other attacking modified attacking creature you control. [i](Equipment, Auras you control, and counters are modifications.)[/i] => The Seeker can't be blocked by creatures with greater power.
+Whenever The Seeker deals combat damage to a player, draw a card for each other modified attacking creature you control. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+CW05 — Gajalaka Scout
+rules_text: When this creature enters or dies, create a 1/1 white Cat Ranger creature token. => When this creature enters, if it was cast, and when it dies, create a 1/1 white Cat Ranger creature token.
+
+Wirebug Ride
+cost: {2}{R}{R} => {3}{R}{R}
+rules_text: This spell costs {2} less to cast if it targets a creature with power less than the greatest power among creatures you control.
+Gain control of target creature until end of turn. Untap it. It gains haste until end of turn and must be blocked this turn if able. => This spell costs {2} less to cast if it targets a creature with power less than the greatest power among creatures you control.
+Gain control of target creature until end of turn. Untap it. Until end of turn, it gains haste and must be blocked if able.
+
+CB11 — Vicious Rebirth
+rules_text: Target creature gains deathtouch until end of turn. When it dies this turn, return it to the battlefield tapped under its owner's control. => Until end of turn, target creature gets +1/+1 and gains “When this creature dies, return it to the battlefield tapped under its owner's control.”
+
+CU14 — Muck-Lurker Jyuratodus
+rules_text: Quarry {3}{U} — 6/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library. => Quarry {3}{U} — 7/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library.
+special_text: Quarry {3}{U} — 6/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library. => Quarry {3}{U} — 7/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library.
+
+CW13 — Nerscylla
+rules_text: [b]Quarry[/b] {2}{W} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield. => Quarry {2}{W} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield.
+special_text: [b]Quarry[/b] {2}{W} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield. => Quarry {2}{W} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield.
+
+CW12 — Avalanche Tackle
+rules_text: Choose one —
+• This spell deals 5 damage to target tapped creature.
+• Destroy target enchantment. => Choose one —
+• This spell deals 4 damage to target tapped creature.
+• Destroy target artifact or enchantment.
+
+Seliana
+rules_text: This land enters tapped and prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+{T}: Add {R} or {U}. => This land enters tapped and prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+{T}: Add {U} or {R}.
+
+Vaal Hazak, The Corpse-Coated
+rules_text: As an additional cost to cast this spell, capitalize {6}. [i](For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)[/i]
+Flying
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn. => As an additional cost to cast this spell, capitalize {6}. [i](For capitalize costs, removing counters from your creatures and sacrificing artifacts and/or tokens helps pay. Each counter pays for {1}, and each permanent sacrificed pays for {2}.)[/i]
+Flying, lifelink
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn.
+
+CB13 — Lurking Khezu
+rules_text: Quarry {2}{B} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card. => Quarry {2}{B} — 6/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+special_text: Quarry {2}{B} — 5/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card. => Quarry {2}{B} — 6/ [i](You may cast this as a battle an opponent protects. Remove a defense counter at the beginning of your upkeep. It becomes a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+
+CU08 — Gobul
+rules_text: Ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+{2}{U}: This creature can't be blocked this turn. => Ward {1} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+{3}{U}: This creature can't be blocked this turn.
+
+CA01 — Guardian Seikret
+rules_text: When this creature enters, search your library for a basic land card, reveal it, then shuffle and put that card on top.
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i] => When this creature enters, you may search your library for a basic land card, reveal it, then shuffle and put that card on top.
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i]
+
+CU04 — Great Jagras
+rules_text: [b]Vigilance[/b]
+This creature enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i] => Vigilance
+This creature enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Weapon Maintenance
+rules_text: When this enchantment enters, choose target equipment card or card with salvage in your graveyard. Return it to the battlefield. If it has salvage, it enters transformed.
+{1}{R}{W}: Put a hone counter on target Equipment you control without one on it. It gains “Equipped creature gets +1/+1.” Attach it to target creature you control. => When this enchantment enters, choose target equipment card or card with salvage in your graveyard. Return it to the battlefield. If it has salvage, it enters transformed.
+{2}{R}{W}: Put a hone counter on target Equipment you control. Attach it to target creature you control. Activate only during your turn. [i](Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+
+Blazing Nu Udra
+rules_text: This creature enters with eight oil counters on it.
+This creature gets +1/+1 for each counter on it.
+If this creature would be dealt damage while it has an oil counter on it, instead prevent that damage and remove one from it. If the source of that damage was a creature, this creature deals that much damage to that creature. Otherwise, it deals that damage to that source's controller. => This creature enters with eight oil counters on it.
+This creature gets +1/+1 for each counter on it.
+If this creature would be dealt damage by a source an opponent controls while it has an oil counter on it, instead prevent that damage and remove one from it. This creature deals damage equal to the damage prevented this way to that source's controller.
+
+CG14 — Pop-Up Camp
+rules_text: When this artifact enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+When this artifact is sacrificed, draw a card. Then you may put a land card from your hand onto the battlefield.
+{2}{G}: Sacrifice this artifact. => When this artifact enters or leaves the battlefield, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+{2}{G}, Sacrifice this artifact: You may put a land card from your hand onto the battlefield. [i](Do this after you resolve its leaves ability.)[/i]
+
+CB15 — Harvest the Fallen
+rules_text: As an additional cost to cast this spell, sacrifice an artifact or creature.
+You draw a card and create a Component token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+Flashback {3}{B}{B} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => As an additional cost to cast this spell, sacrifice an artifact or creature.
+Draw a card. Create a Component token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+Flashback {3}{B}{B} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Component
+rules_text: {1}, {T}: Exile the top card of your library. Until the end of your next turn, you may play that card. => {1}, {T}, Sacrifice this artifact: Exile the top card of your library. Until the end of your next turn, you may play that card.
+
+Ruthless Yian-Garuga
+rules_text: Flying
+Whenever you sacrifice one or more permanents, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+Salvage {U}{B} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Flying
+Whenever you sacrifice one or more permanents, you may put that many +1/+1 counters on this creature. Do this only once each turn.
+Salvage {U}{B} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+
+VERSION 6 CHANGELOG
 ====================
 
 Ruthless Yian-Garuga added.
