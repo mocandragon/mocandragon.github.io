@@ -1,4 +1,542 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Ambusher Lagombi added.
+CR14 — Pillar of Flame added.
+CU04 — Wulg Tailraider added.
+CG15 — Roaming Banbaro added.
+Zorah Magdaros, Moving Mountain added.
+Yian Kut-Ku added.
+Great Girros added.
+Jade Barroth added.
+Great Jagras added.
+Barlagual added.
+Berserk Lunagaron added.
+Pyrantula added.
+Ajarakan added.
+CR14 — Magmatic Agnaktor added.
+CR12 — Crafty Aknosom added.
+Anteka added.
+Noble Sacrifice added.
+Flaming Espinas added.
+Gendrome added.
+Predator's Tactics added.
+Lagiacrus added.
+Abyssal Lagiacrus added.
+Nargacuga, Pouncing Shadow added.
+Master Hornblower added.
+Accursed Magnamalo added.
+Goss Harag added.
+Titanic Balahara added.
+Barrel Bomb added.
+Brute Stealth added.
+Malzeno, Fallen Guardian added.
+Razing Rampage added.
+
+Lagombi removed.
+CR14 — Lightning Strike removed.
+CU04 — Great Jagras removed.
+CG15 — Invader Banbaro removed.
+Zorah Magdaros removed.
+Opportunist Legiana removed.
+
+Vaal Hazak, The Corpse-Coated
+rules_text: As an additional cost to cast this spell, capitalize {6}.
+Flying, lifelink
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn. => As an additional cost to cast this spell, capitalize any number of times. This spell costs {2} less to cast for each time you do.
+Flying, lifelink
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn.
+
+CG03 — Migratory Seikret
+rules_text: Trample
+{2}{G}: This creature gets +X/+0 until end of turn, where X is the greatest power among creatures you control. Activate only if this creature is attacking alone and only once each turn. => Trample
+{2}{G}: This creature gets +X/+0 until end of turn, where X is the greatest power among creatures you control. Activate only if this creature is attacking a player or battle alone and only once each turn.
+
+CU07 — Royal Ludroth
+rules_text: You may cast this spell as though it had flash if you capitalize {2} as an additional cost to cast it.
+Islandcycling {2} => You may cast this spell as though it had flash if you capitalize as an additional cost to cast it.
+Basic landcycling {2}
+
+Nakarkos, Insatiable Skeleton
+rules_text: Ward—Sacrifice a nonland permanent.
+Whenever one or more other permanent cards are put into graveyards from anywhere, exile them and put a +1/+1 counter on Nakarkos.
+You may cast permanent spells from among cards exiled with Nakarkos and spend mana of any type to cast them by removing two counters from Nakarkos in addition to paying their other costs. If you cast a spell this way, it enters with a finality counter on it. => Ward—Sacrifice a nonland permanent.
+Whenever one or more other permanent cards are put into graveyards from anywhere, exile them and put a +1/+1 counter on Nakarkos.
+You may cast permanent spells from among cards exiled with Nakarkos by removing two counters from Nakarkos in addition to paying their other costs. If you cast a spell this way, it has prismatic and enters with a finality counter on it.
+
+Indomitable Rey Dau
+rules_text: Flying
+Whenever a player casts a spell other than their first spell during each of their turns, put a +1/+1 counter on this creature.
+Whenever this creature attacks alone, it gets +X/+X until end of turn, where X is the number of counters on it. => Flying
+Whenever a player casts a spell other than their first spell during each of their turns, put a +1/+1 counter on this creature.
+Whenever this creature attacks a player or battle alone, it gets +X/+X until end of turn, where X is the number of counters on it.
+
+Elder Fugen of Kamura
+rules_text: Creatures you control that are attacking alone have first strike and trample.
+Whenever one or more creatures you control deal combat damage to a player, draw a card. => Whenever a creature you control attacks a player or battle alone, it gains first strike and trample until end of turn.
+Whenever one or more creatures you control deal combat damage to a player, draw a card.
+
+CG01 — Helpful Grimalkyne
+rules_text: Whenever a creature you control attacks alone, it gets +1/+1 until end of turn.
+When this creature dies, create a 1/1 white Cat Ranger creature token. => Whenever a creature you control attacks a player or battle alone, it gets +1/+1 until end of turn.
+pt: 0/1 => 1/1
+
+CG04 — Guardian Palamute
+rules_text: Vigilance
+Whenever a creature you control attacks alone, it gets +1/+1 until end of turn. => Vigilance
+Whenever a creature you control attacks a player or battle alone, it gets +1/+1 until end of turn.
+pt: 3/2 => 2/3
+
+CB04 — Pukei-Pukei
+rules_text: Flying, deathtouch
+Whenever you invade, this creature deals 1 damage to each opponent. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => Flying, deathtouch
+Whenever you invade, this creature deals 1 damage to each opponent. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+Malfestio
+rules_text: Flying
+Whenever this creature attacks, you may capitalize {2}. When you do, tap target creature defending player controls. It doesn't untap during its controller's next untap step. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i] => Flying
+Whenever this creature attacks, you may capitalize. When you do, draw a card. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+
+Chain of Predation
+rules_text: When this enchantment enters, mill three cards.
+Each creature card in your graveyard has scavenge. The scavenge cost is equal to its mana cost reduced by {B}, {G}, or {1}. [i](Exile a creature card from your graveyard and pay its scavenge cost: Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)[/i] => When this enchantment enters, mill three cards.
+Exile a creature card from your graveyard and pay its mana cost reduced by {BG}: Put a number of +1/+1 counters on target creature equal to the exiled card's power. Activate only as a sorcery and only once each turn. [i](The cost can also be reduced by {B}, {G}, or {1}.)[/i]
+
+Gemma of Avis Unit
+rules_text: At the beginning of combat on your turn, choose another target creature you control. For each Aura and Equipment you control attached to Gemma, create a token that's a copy of it attached to the chosen creature. Each of those tokens has “At the beginning of the end step, sacrifice this token.” => Ward {2}
+At the beginning of combat on your turn, choose another target creature you control. For each Aura and Equipment you control attached to Gemma, create a token that's a copy of it attached to the chosen creature. Each of those tokens has “At the beginning of the end step, sacrifice this token.”
+
+Fiorayne, Knight of Elgado
+rules_text: Vigilance
+Whenever Fiorayne attacks, create a 1/1 red Human Ranger creature token that's tapped and attacking if she's equipped. Do the same for if she's enchanted, and for if she has a counter on her. => Vigilance
+Whenever Fiorayne attacks, create a 1/1 red Human Ranger creature token if she's enchanted, one of those tokens if she's equipped, and one of those tokens if she has a counter on her. Those tokens enter tapped and attacking.
+artist: TextbookT => Monster Hunter Rise Sunbreak Promotional Art
+
+Nargacuga, Pouncing Shadow
+rules_text: Flash
+When Nargacuga enters, until your next turn, spells you cast from your graveyard or from exile can be cast as though they had flash. Those spells cost {1} less to cast.
+{1}, Exile two cards from your graveyard: You may cast target permanent card from your graveyard this turn. Activate only once each turn. => Flash
+Whenever Nargacuga enters or attacks, you may cast up to one target card from your graveyard. If that spell would be put into a graveyard, exile it instead. A permanent spell cast this way enters with a finality counter on it.
+
+CW14 — Impenetrable Winds
+flavor_text: [i][/i] => [i]The best defense is simply stopping anything from touching you.[/i]
+
+CG03 — Migratory Seikret
+rules_text: Trample
+{2}{G}: This creature gets +X/+0 until end of turn, where X is the greatest power among creatures you control. Activate only if this creature is attacking alone and only once each turn. => Trample
+{2}{G}: This creature gets +X/+0 until end of turn, where X is the greatest power among creatures you control. Activate only if this creature is attacking a player or battle alone and only once each turn.
+
+Pink Rathian
+cost: {3}{R}{R} => {4}{R}{R}
+pt: 3/3 => 4/4
+
+Gendrome
+
+Zinogre, Lord of Lightning
+rules_text: Ward—Pay 3 life, haste
+When Zinogre enters and whenever you invade, put two charge counters on it. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i]
+Whenever Zinogre attacks, it deals damage to each opponent equal to the number of charge counters on it. => Ward—Pay 3 life, haste
+When Zinogre enters and whenever you invade, put a charge counter on it.
+Whenever Zinogre attacks, it deals damage to each opponent equal to twice the number of charge counters on it.
+
+CR02 — Scrappy Felyne
+rules_text: Whenever a creature you control attacks alone, it gets +1/+0 until end of turn. ttach up to one target Equipment you control to it. => Whenever a creature you control attacks a player or battle alone, it gets +1/+0 until end of turn. Attach up to one target Equipment you control to it.
+
+CU02 — Daimyo Hermitaur
+rules_text: This creature enters prepared and with a defender counter on it. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i] => This creature enters prepared with a defender counter on it. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+
+CW03 — Prepared Survivalist
+flavor_text: [i]The greatest tool in a hunter's arsenal is the trusty carving knife.[/i] => [i][/i]
+
+Provisions Manager
+rules_text: Whenever another Human or Ranger you control enters, create a Weapon token. Attach it to that creature. This ability triggers only once each turn. [i](It's an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i] => Whenever a Ranger you control enters, create a Weapon token and attach it to that creature. This ability triggers only once each turn. [i](It's an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i]
+
+CW08 — Lala Barina
+rules_text: Reach
+Whenever a creature you control attacks alone, tap target creature defending player controls. If this creature is attacking, that creature doesn't untap during its controller's next untap step. => Reach
+Whenever you attack, if a creature you control is attacking a player or battle alone, tap target creature defending player controls. If this creature is attacking, that creature doesn't untap during its controller's next untap step.
+pt: 3/3 => 3/4
+
+CR12 — Mining Mission
+
+Ahtal-Ka
+type: Creature — Insect => Creature — Insect Artificer
+rules_text: When this creature enters, create a tapped Component token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+At the beginning of combat on your turn, put a number of +1/+1 counters equal to this creature's power on up to one target artifact you control. If it's not a creature, it becomes a 0/0 artifact creature. Sacrifice that artifact at the beginning of the next end step. => When this creature enters, create a tapped Component token. [i](An artifact with “{1}, {T}, Sacrifice this artifact: Exile the top card of your library. Until the end of your next turn, you may play that card.”)[/i]
+At the beginning of combat on your turn, put a number of +1/+1 counters equal to this creature's power on up to one target artifact you control. If it's not a creature, it becomes a 0/0 artifact creature. Sacrifice it at the beginning of the next end step.
+
+Pyre Rakna-Kadaki
+rules_text: Menace, reach
+Whenever you invade, create a 2/1 red Spider creature token with reach. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => Menace, reach
+Whenever you invade, create a 2/1 red Spider creature token with reach. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+CU07 — Royal Ludroth
+rules_text: You may cast this spell as though it had flash if you capitalize {2} as an additional cost to cast it. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i]
+Islandcycling {2} [i]({2}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)[/i] => You may cast this spell as though it had flash if you capitalize as an additional cost to cast it. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+The Seeker, of the First Fleet
+rules_text: The Seeker can't be blocked by creatures with greater power.
+Whenever The Seeker deals combat damage to a player, draw a card for each other modified attacking creature you control. [i](Equipment, Auras you control, and counters are modifications.)[/i] => The Seeker can't be blocked by creatures with greater power.
+Whenever The Seeker attacks and isn't blocked, draw a card for each other attacking creature you control that's enchanted, equipped or that has a counter on it.
+
+CG05 — Bulldrome
+rules_text: Ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+Whenever you invade, put a +1/+1 counter on this creature. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => Ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+Whenever you invade, put a +1/+1 counter on this creature. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+CB14 — Bring Down the Behemoth
+cost: {B}{B} => {1}{B}{B}
+rules_text: As an additional cost to cast this spell, capitalize {3}. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i]
+Destroy target creature. => As an additional cost to cast this spell, you may capitalize. [i](Remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+Destroy target creature. If this spell was capitalized, exile it instead.
+
+Capture Expert
+rules_text: When this creature enters, you may capitalize {2}. When you do, exile target creature an opponent controls until this creature leaves the battlefield. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i] => When this creature enters, you may pay {2} or capitalize. When you do, exile target creature an opponent controls until this creature leaves the battlefield. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+
+Shagaru Magala, Heaven's Wheel
+rules_text: As an additional cost to cast this spell, capitalize {8}. [i](Each counter you remove from your creatures pays for {1}, and each token you sacrifice pays for {2}.)[/i]
+Flying, haste
+Whenever Shagaru Magala attacks, until your next turn, each of up to X target creatures attack each combat if able and gain “Whenever this creature deals combat damage, you lose that much life,” where X is the number of permanents you've sacrificed this turn. => As an additional cost to cast this spell, capitalize 8. [i](Each counter you remove from your creatures pays for {1}, and each token you sacrifice pays for {2}.)[/i]
+Flying, haste
+Whenever Shagaru Magala attacks, until your next turn, each of up to X target creatures attack each combat if able and gain “Whenever this creature deals combat damage, you lose that much life,” where X is the number of permanents you've sacrificed this turn.
+
+CB12 — Ominous Portent
+rules_text: As an additional cost to cast this spell, capitalize {2}. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i]
+Surveil 2, then draw two cards. => As an additional cost to cast this spell, capitalize or pay {2}. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+Surveil 2, then draw two cards.
+
+CB11 — Vicious Rebirth
+rules_text: Until end of turn, target creature gets +1/+1 and gains “When this creature dies, return it to the battlefield tapped under its owner's control.” => Until end of turn, target creature gets +1/+1 and gains “When this creature dies, return it to the battlefield tapped under its owner's control with an additional +1/+1 counter on it.”
+
+CU14 — Muck-Lurker Jyuratodus
+rules_text: Quarry {3}{U} — 7/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library. => Quarry {3}{U} — 7 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library.
+special_text: Quarry {3}{U} — 7/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library. => Quarry {3}{U} — 7 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+When this permanent enters, up to one target creature's owner puts it on their choice of the top or bottom of their library.
+
+CW13 — Nerscylla
+rules_text: Quarry {2}{W} — 5/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield. => Quarry {3}{W} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield.
+special_text: Quarry {2}{W} — 5/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield. => Quarry {3}{W} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Reach
+When this permanent enters, exile up to one target nonland permanent you don't control until this permanent leaves the battlefield.
+
+CW11 — Qurupeco
+rules_text: Flying
+When this creature enters, you gain 3 life.
+Plainscycling {2} [i]({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)[/i] => Flying
+When this creature enters, you gain 3 life.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+CR06 — Volvidon
+rules_text: Reach
+Whenever you invade, this creature gets +1/+0 and gains menace until end of turn. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => Reach
+Whenever you invade, this creature gets +1/+0 and gains menace until end of turn. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+The Caravaneer, Treasure Hunter
+rules_text: Vigilance
+The Caravaneer enters with a +1/+1 counter on him for each artifact you sacrificed this turn.
+At the beginning of your end step, surveil X, where X is the number of counters removed from creatures you controlled this turn. Then if you sacrificed an artifact this turn, draw a card. => Vigilance
+The Caravaneer enters with two +1/+1 counters on him.
+As an additional cost to cast a noncreature spell, you may remove a counter from a creature you control. If you do, that spell costs {2} less to cast.
+pt: 2/2 => 0/0
+
+CR09 — Basarios
+rules_text: Quarry {2}{R} — 6/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+When this permanent enters, create a tapped Mountain token. => Quarry {2}{R} — 6 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+When this permanent enters, create a tapped Mountain token.
+special_text: Quarry {2}{R} — 6/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+When this permanent enters, create a tapped Mountain token. => Quarry {2}{R} — 6 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+When this permanent enters, create a tapped Mountain token.
+
+Vaal Hazak, the Corpse-Coated
+rules_text: As an additional cost to cast this spell, capitalize {X}. This spell costs {X} less to cast. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i]
+Flying, lifelink
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn. => As an additional cost to cast this spell, capitalize any number of times. This spell costs {2} less to cast for each time you do [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+Flying, lifelink
+At the beginning of your end step, create a 0/0 black Germ creature token. Put X +1/+1 counters on it, where X is the number of permanents you sacrificed this turn.
+
+CR08 — Tetsucabra
+rules_text: Trample
+When this creature enters, discard a card, then draw a card.
+Mountaincycling {2} [i]({2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)[/i] => Trample
+When this creature enters, discard a card, then draw a card.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+CB06 — Rompopolo
+rules_text: This creature enters with two oil counters on it.
+Capitalize {4}{B}: Each opponent loses 2 life. Activate only once each turn. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i] => This creature enters with two oil counters on it.
+{2}{B}, Capitalize: Each opponent loses 2 life. Activate only as a sorcery and only once each turn. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+
+CB13 — Lurking Khezu
+rules_text: Quarry {2}{B} — 6/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card. => Quarry {2}{B} — 6 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+special_text: Quarry {2}{B} — 6/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card. => Quarry {2}{B} — 6 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Flying
+When this permanent enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+
+Fated Emergence
+cost: {2}{B}{R}{G} => {1}{B}{R}{G}
+rules_text: Mill five cards, then put up to four creature cards with total mana value X or less from your hand and/or graveyard onto the battlefield, where X is the greatest power among creatures you control. => Mill four cards, then put up to four creature cards with total mana value X or less from your hand and/or graveyard onto the battlefield, where X is the greatest power among creatures you controlled as you cast this spell.
+
+Gammoth
+rules_text: Whenever a creature you control attacks alone, if it doesn't have a shield counter on it, put one on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever one or more counters are removed from a creature you control, draw a card. => Whenever a creature you control attacks a player or battle alone, if it doesn't have a shield counter on it, put one on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever one or more counters are removed from a creature you control, draw a card.
+
+Cohoot
+rules_text: Flying
+Whenever another creature you control attacks alone, mill a card. If that card is a land, that creature gets +1/+1 until end of turn and you put that card into your hand. Otherwise, put a +1/+1 counter on that creature. => Flying
+Whenever another creature you control attacks a player or battle alone, mill a card. If that card is a land, that creature gets +1/+1 until end of turn and you put that card into your hand. Otherwise, put a +1/+1 counter on that creature.
+
+Bunny Dango
+rules_text: When you cast this spell, copy it. [i](The copy becomes a token.)[/i]
+{2}, {T}, Sacrifice this artifact: Target player gains 3 life. Put a +1/+1 counter on up to one target creature. Activate only as a sorcery. => When you cast this spell, copy it. [i](The copy becomes a token.)[/i]
+When you sacrifice this artifact, you may draw a card. If you do, discard a card.
+{2}, {T}, Sacrifice this artifact: Target player gains 3 life. Put a +1/+1 counter on up to one target creature. Activate only as a sorcery.
+
+Glavenus
+rules_text: When this creature enters, create a colorless Equipment artifact token named Flaming Blade with “Equipped creature gets +2/+0 and has haste” and equip {2}. Attach it to this creature.
+Whenever one or more equipped creatures you control attack a player, exile the top card of your library. You may cast it. If you don't, this creature deals 2 damage to that player and you gain 2 life. => When this creature enters, create a Weapon token, put a hone counter on it, and attach it to this creature. [i](It's an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}. Each hone counter on an Equipment grants +1/+0 to equipped creature.)[/i]
+Whenever one or more equipped creatures you control attack a player, exile the top card of your library. You may cast it. If you don't, this creature deals 2 damage to that player and you gain 2 life.
+pt: 3/5 => 3/4
+
+CB07 — Radobaan
+rules_text: Menace
+Whenever you invade, this creature gets +3/+0 until end of turn. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => Menace
+Whenever you invade, this creature gets +3/+0 until end of turn. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+CR15 — Destructive Emergence
+rules_text: This spell costs {2} less to cast if it isn't being cast from your hand or if it targets a battle.
+Destructive Emergence deals 6 damage to target creature or battle. => This spell costs {2} less to cast if it targets a battle.
+Destructive Emergence deals 6 damage to target creature or battle.
+
+Wyverian Chief
+rules_text: When this creature enters, create a Food token. [i](It's an artifact with “{2}, {T}, Sacrifice this token: You gain 3 life.”)[/i]
+Tokens you control have exalted. [i](Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among your permanents.)[/i] => When this creature enters, create a Food token. [i](It's an artifact with “{2}, {T}, Sacrifice this token: You gain 3 life.”)[/i]
+Whenever a creature you control attacks a player or battle alone, it gets +1/+1 until end of turn for each token you control.
+pt: 2/3 => 2/2
+
+Fulgur Stalker
+rules_text: Whenever you invade, target creature you control with base power 2 or less can't be blocked this turn. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => At the beginning of combat on your turn, if you invaded this turn, target creature gains menace and haste until end of turn. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+CU03 — Ice Fang
+rules_text: When this Equipment enters, create a 1/1 red Human Ranger creature token and attach this Equipment to it.
+Equipped creature gets +2/+1.
+Whenever equipped creature deals combat damage to a creature, tap that creature. It doesn't untap during its controller's next untap step.
+Equip {3} [i]({3}: Attach to target creature you control. Equip only as a sorcery.)[/i] => When this Equipment enters, create a 1/1 red Human Ranger creature token and attach this Equipment to it.
+Equipped creature gets +2/+1.
+Whenever equipped creature deals combat damage to a creature, tap that creature. It doesn't untap during its controller's next untap step.
+Equip {3}
+
+Frederica, Valux Princess
+cost: {1}{U}{R} => {2}{U}{R}
+rules_text: Frederica can't be blocked unless defending player also blocks all tokens attacking them.
+Whenever Frederica attacks, create a tapped and attacking token that's a copy of another target attacking creature you control, except it's not legendary. Sacrifice it at the beginning of the next end step. => Ward—Pay 3 life.
+Frederica can't be blocked unless defending player also blocks all tokens attacking them.
+Whenever Frederica attacks, create a tapped and attacking token that's a copy of another target attacking creature you control, except it's not legendary. Sacrifice it at the beginning of the next end step.
+pt: 2/2 => 2/3
+
+Ambushing Xu Wu
+cost: {2}{R}{R} => {1}{R}{R}
+rules_text: Double strike, haste
+Whenever this creature attacks, if you've invaded this turn, create a Weapon token and attach it to this creature. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter. A Weapon token is an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i] => Double strike, menace
+Whenever this creature deals combat damage to a player or battle, if you've invaded this turn, create a Weapon token and attach it to target creature. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter. A Weapon token is an Equipment artifact with “Equipped creature gets +1/+1” and equip {2}.)[/i]
+pt: 2/4 => 1/3
+
+Tamer of the Mythic
+pt: 3/3 => 2/2
+
+Nakarkos, Insatiable Skeleton
+rules_text: Ward—Sacrifice a creature.
+Whenever one or more other permanent cards are put into graveyards from anywhere, exile them and put a +1/+1 counter on Nakarkos.
+You may cast permanent spells from among cards exiled with Nakarkos and spend mana of any type to cast them by removing two counters from Nakarkos in addition to paying their other costs. If you cast a spell this way, it enters with a finality counter on it. => Ward—Sacrifice a nonland permanent.
+Whenever one or more other permanent cards are put into graveyards from anywhere, exile them and put a +1/+1 counter on Nakarkos.
+You may cast permanent spells from among cards exiled with Nakarkos by removing two counters from Nakarkos in addition to paying their other costs. If you cast a spell this way, it has prismatic and enters with a finality counter on it. [i](Cast it using mana of any type.)[/i]
+
+Indomitable Rey Dau
+rules_text: Flying
+Whenever a player casts a spell other than their first spell during each of their turns, put a +1/+1 counter on this creature.
+Whenever this creature attacks alone, it gets +X/+X until end of turn, where X is the number of counters on it. => Flying
+Whenever a player casts a spell other than their first spell during each of their turns, put a +1/+1 counter on this creature.
+Whenever this creature attacks a player or battle alone, it gets +X/+X until end of turn, where X is the number of counters on it.
+
+CG13 — Supply Restock
+rules_text: Put a +1/+1 counter on target creature.
+If this spell was cast from anywhere other than your hand, create a Food token. [i](It's an artifact with “{2}, {T}, Sacrifice this token: You gain 3 life.”)[/i]
+Flashback {1}{G}. Flashback only as a sorcery. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Put a +1/+1 counter on target creature. 
+If this spell was cast from anywhere other than your hand, create a Food token. [i](It's an artifact with “{2}, {T}, Sacrifice this token: You gain 3 life.”)[/i]
+Flashback {1}{G}. Flashback only as a sorcery. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+CW04 — Crafty Hunter
+rules_text: When this creature enters, you may capitalize {2}. If you do, draw a card. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i] => When this creature enters, you may capitalize. If you do, draw a card. [i](To capitalize, remove a counter from a creature you control or sacrifice an artifact or a token.)[/i]
+flavor_text: [i]Even in the midst of the hunt, it's worth spending time on getting a perfectly cooked steak.[/i] => [i][/i]
+
+CG09 — Abiorg
+rules_text: Trample
+Whenever this creature attacks alone, it gets +2/+2 until end of turn. => Trample
+Whenever this creature attacks a player or battle alone, it gets +2/+2 until end of turn.
+
+CG08 — Congalala
+type: Creature — Ape Monkey => Creature — Monkey
+
+CB09 — Almudron
+rules_text: Menace
+When this creature enters, remove any number of counters from up to one target creature.
+Swampcycling {2} [i]({2}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)[/i] => Menace
+When this creature enters, remove any number of counters from up to one target creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+CG10 — Najarala
+rules_text: Vigilance
+When this creature enters, put three +1/+1 counters on target creature.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i] => Vigilance
+When this creature enters, put three +1/+1 counters on target creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+CB03 — Mischievous Melynx
+
+Village Master
+rules_text: This creature can't be blocked by creatures with greater power.
+Whenever this creature deals combat damage to a player, it becomes prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i] => Whenever this creature attacks, it becomes prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+
+Sky-King's Wrath
+rules_text: This spell deals 4 damage to target creature. Then if this spell was cast from anywhere other than your hand, you may pay {1}{R}. If you do, it deals 4 damage to each other creature. [i](Pay before the creature would die.)[/i]
+Flashback {3}{R}{R} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => This spell deals 4 damage to target creature. Then if this spell was cast from anywhere other than your hand, you may pay {1}{R}. If you do, it deals 4 damage to each other creature.
+Flashback {3}{R}{R} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Redhelm Arzuros
+rules_text: At the beginning of each end step, if you invaded this turn, this creature deals 1 damage to each of any number of target creatures and/or battles controlled by different players. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i] => At the beginning of your end step, if you've invaded this turn, this creature deals 1 damage to each of any number of target creatures and/or battles controlled by different players. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+
+Tzitzi-Ya-Ku
+rules_text: Whenever this creature attacks, you may capitalize {2}. [i](As part of a capitalize cost, you may remove counters from your creatures and sacrifice artifacts and tokens. Counters pay for {1} and permanents pay for {2}.)[/i]
+Whenever you remove one or more counters from a creature, this creature gets +1/+0 until end of turn and can't be blocked this turn. => Whenever this creature attacks, you may remove a counter from a creature you control.
+Whenever you remove one or more counters from a creature, this creature gets +1/+0 until end of turn and can't be blocked this turn.
+
+Tetranadon
+rules_text: When this creature enters, put a shield counter on each creature you control. At the beginning of the next end step, remove a shield counter from each of those creatures. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i] => Vigilance
+{1}{U}, {T}, Remove a counter from a creature you control: Tetranadon becomes prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+pt: 3/5 => 2/4
+
+Remobra
+rules_text: Flying
+This creature can't block.
+Whenever you sacrifice another creature, you may pay {1}{B}. If you do, return this card from your graveyard to the battlefield with a finality counter on it. => Flying
+This creature can't block.
+You may cast this card from your graveyard if you've sacrificed a creature not named Remobra this turn. If you do, it enters with a finality counter on it.
+
+Surging Monoblos
+rules_text: Quarry {2}{R} — 4/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Menace
+[i]Enrage[/i] — Whenever this permanent is dealt damage, you may discard a card. If you do, draw a card. => Quarry {2}{R} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Menace
+[i]Enrage[/i] — Whenever this permanent is dealt damage, you may discard a card. If you do, draw a card. [i](Even if this is a battle.)[/i]
+special_text: Quarry {2}{R} — 4/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Menace
+[i]Enrage[/i] — Whenever this permanent is dealt damage, you may discard a card. If you do, draw a card. => Quarry {2}{R} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Menace
+[i]Enrage[/i] — Whenever this permanent is dealt damage, you may discard a card. If you do, draw a card. [i](Even if this is a battle.)[/i]
+
+Copper Blangonga
+rules_text: Quarry {1}{G} — 4/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+Whenever you attack, put a +1/+1 counter on target creature that's attacking alone or that's attacking a battle. => Quarry {1}{G} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+Whenever you attack, put a +1/+1 counter on target creature that's attacking a player or battle alone. [i](Even if this is a battle.)[/i]
+special_text: Quarry {1}{G} — 4/ [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+Whenever you attack, put a +1/+1 counter on target creature that's attacking alone or that's attacking a battle. => Quarry {1}{G} — 5 [i](You may cast this as a Quarry battle an opponent protects. Remove a defense counter at your upkeep. It's a creature once defeated.)[/i]
+Trample
+Whenever you attack, put a +1/+1 counter on target creature that's attacking a player or battle alone. [i](Even if this is a battle.)[/i]
+
+Vanguard Gunlancer
+rules_text: Trample
+Whenever a creature you control attacks alone, it gets +3/+0 until end of turn. => Trample
+Whenever a creature you control attacks a player or battle alone, it gets +3/+0 until end of turn.
+
+Legiana
+rules_text: Flying
+Whenever this creature deals combat damage to a player, tap target creature they control and create a Stagger Blight attached to it. [i](If enchanted creature would untap, its controller destroys a Stagger Blight on it instead.)[/i]
+Salvage {1}{W}{U} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Flying
+Whenever this creature deals combat damage to a player, tap target creature they control and create a Stagger Blight attached to it. [i](If enchanted creature would untap, its controller destroys a Stagger Blight on it instead.)[/i]
+Salvage {1}{W}{U} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Seltas Queen
+rules_text: When this creature enters, create a 2/2 black Insect creature token with flying named Seltas.
+{1}, Sacrifice a token: This creature gains indestructible until end of turn. Tap it.
+Salvage {1}{W}{B} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => When this creature enters, create a 2/2 black Insect creature token with flying named Seltas.
+{1}, Sacrifice a token: This creature gains indestructible until end of turn. Tap it.
+Salvage {1}{W}{B} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Odogaron
+rules_text: During your turn, this creature has first strike.
+Whenever you invade, put a +1/+1 counter on this creature. [i](You invade when you cast spells from outside your hand, or nontoken creatures you control that weren't cast enter.)[/i]
+Salvage {B}{R} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => During your turn, this creature has first strike.
+Whenever you invade, put a +1/+1 counter on this creature. [i](You invade by casting spells from outside your hand, or having one or more nontoken nonlands that weren't cast enter.)[/i]
+Salvage {B}{R} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Plesioth
+rules_text: Trample, haste
+Whenever you cast a prepare spell, you may pay {2}. If you do, copy it. You may choose new targets for the copy.
+Salvage {1}{U}{R} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Trample, haste
+Whenever you cast a prepared spell, you may pay {2}. If you do, copy it. You may choose new targets for the copy.
+Salvage {1}{U}{R} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+CW06 — Great Jaggi
+rules_text: Vigilance
+Salvage {2}{W} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Vigilance
+Salvage {2}{W} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+CR03 — Great Wroggi
+rules_text: {1}{R}: This creature gets +1/+0 until end of turn.
+Salvage {1}{R} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => {1}{R}: This creature gets +1/+0 until end of turn.
+Salvage {1}{R} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Great Maccao
+rules_text: Reach
+Whenever a creature you control attacks alone, it gets +1/+0 and gains flying until end of turn.
+Salvage {1}{G}{W} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Reach
+Whenever a creature you control attacks a player or battle alone, it gets +1/+0 and gains flying until end of turn.
+Salvage {1}{G}{W} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Ruthless Yian-Garuga
+rules_text: Flying
+Whenever you sacrifice one or more permanents, you may put that many +1/+1 counters on this creature. Do this only once each turn.
+Salvage {U}{B} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Flying
+Whenever you sacrifice one or more permanents, you may put that many +1/+1 counters on this creature. Do this only once each turn.
+Salvage {U}{B} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Territorial Anjanath
+rules_text: Haste
+[i]Enrage[/i] — Whenever this creature is dealt damage, put two +1/+1 counters on it, then it deals 2 damage to each opponent. [i](It must survive the damage to get the counters.)[/i]
+Salvage {2}{R}{G} [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Haste
+[i]Enrage[/i] — Whenever this creature is dealt damage, put two +1/+1 counters on it, then it deals 2 damage to each opponent. [i](It must survive the damage to get the counters.)[/i]
+Salvage {2}{R}{G} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+Seregios
+rules_text: Flying, double strike, haste
+Salvage—{1}{R}{W}, Discard a card [i](You may cast this card from your graveyard transformed for its Salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i] => Flying, double strike, haste
+Salvage {1}{R}{W} [i](You may cast this card from your graveyard transformed for its salvage cost by sacrificing an artifact or exiling another card with salvage from your graveyard.)[/i]
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Ranger's Binoculars added.
